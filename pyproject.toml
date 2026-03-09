@@ -1,0 +1,22 @@
+[project]
+name = "mcp-server"
+version = "0.1.0"
+description = "A simple MCP Server"
+readme = "README.md"
+authors = [
+    { name = "Juanjo", email = "expositogonzalez.juanjose@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi>=0.135.1",
+    "mcp[cli]>=1.26.0",
+    "python-decouple>=3.8",
+    "requests>=2.32.5",
+]
+
+[project.scripts]
+mcp-server = "mcp_server:main"
+
+[build-system]
+requires = ["uv_build>=0.9.2,<0.10.0"]
+build-backend = "uv_build"
